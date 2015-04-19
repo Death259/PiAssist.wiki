@@ -4,3 +4,4 @@ In a nutshell, this is a BASH script file that I hope will make configuring/usin
 
 ---
 
+[Instructions for Using the PiAssist.sh Script](https://github.com/Death259/PiAssist/wiki/Instructions)
