@@ -11,7 +11,7 @@ The planned functionality of this project is to provide general system informati
 
 ---
 
-Here's the menu options currently available to let you know what the system is capable of.
+Here's the menu options currently available to let you know what the system is capable of:
 
 1. Network (WiFi/Ethernet)
     1. Display Network Information
