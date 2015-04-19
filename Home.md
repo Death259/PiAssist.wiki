@@ -7,3 +7,23 @@ The planned functionality of this project is to provide general system informati
 ---
 
 [Instructions for Using the PiAssist.sh Script](https://github.com/Death259/PiAssist/wiki/Instructions)
+
+
+---
+
+Here's the menu options currently available to let you know what the system is capable of.
+
+1. Network (WiFi/Ethernet)
+    1. Display Network Information
+    2. Scan for WiFi Networks
+    3. Connect to WiFi network (Root Required)
+2. Bluetooth
+    1. Install Bluetooth Packages (Root Required)
+    2. Connect Bluetooth Device
+    3. Remove Bluetooth Device
+    4. Display Registered & Connected Bluetooth Devices
+3. Controller
+4. System Info
+    1. Display System Information
+    2. Display Disk Space
+    3. Display Home Space Utilization
