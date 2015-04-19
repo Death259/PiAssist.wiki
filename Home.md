@@ -23,6 +23,7 @@ Here's the menu options currently available to let you know what the system is c
     3. Remove Bluetooth Device
     4. Display Registered & Connected Bluetooth Devices
 3. Controller
+    1. Configure Game Controller (Root Required)
 4. System Info
     1. Display System Information
     2. Display Disk Space
