@@ -2,7 +2,10 @@
 
 In order to use the script file, you have to get it either on the pi itself or on a usb drive and have that plugged into the pi.
 
-If you have your Pi on the network either via WiFi or Ethernet, you can remotely move files to/from the Pi with [WinSCP](http://winscp.net/eng/index.php).
+If you have your Pi on the network either via WiFi or Ethernet, you can either download the file directly to the pi with wget or move it from another computer with [WinSCP](http://winscp.net/eng/index.php);
+
+To download directly to the pi with wget, use the following command:
+`wget https://raw.githubusercontent.com/Death259/PiAssist/master/PiAssist.sh`
 
 Once you have the file accessible to your pi, then you need to navigate to where the script file is and use the following command:
 
