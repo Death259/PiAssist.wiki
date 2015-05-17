@@ -8,6 +8,7 @@ To download directly to the pi with wget, use the following command:
 
 `wget https://raw.githubusercontent.com/Death259/PiAssist/master/PiAssist.sh`
 
+
 Once you have the file accessible to your pi, then you need to navigate to where the script file is and use the following command:
 
 `chmod +x PiAssist.sh`
