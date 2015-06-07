@@ -30,7 +30,7 @@ Here's the menu options currently available to let you know what the system is c
     1. Display System Information
     2. Display Disk Space
     3. Display Home Space Utilization
-5. 5.Add PiAssist to Emulation Station (Root Required)
+5. Add PiAssist to Emulation Station (Root Required)
 6. Power Menu
     1. Shutdown
     2. Reboot
