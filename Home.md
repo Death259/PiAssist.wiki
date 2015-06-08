@@ -4,7 +4,7 @@ In a nutshell, this is a BASH script file that I hope will make configuring/usin
 
 The planned functionality of this project is to provide general system information (network, remaining storage space, etc.), connecting/removing bluetooth devices, configuring game controllers (for use with emulators) and connecting to WiFi networks.
 
-BASH script files do not have to be compiled, so you don't have to wait for me to create a release. Instead, you can simply download the [project as a zip file](https://github.com/Death259/PiAssist/archive/master.zip) and extract out the PiAssist.sh.
+BASH script files do not have to be compiled, so you don't have to wait for me to create a release. Instead, you can simply download the PiAssist.sh to your Pi.
 
 ---
 
