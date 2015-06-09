@@ -1,4 +1,4 @@
-Retropie Defaults:
+## Retropie Defaults:
 * Username: pi
 * Password: raspberry
 * Hostname: retropie
