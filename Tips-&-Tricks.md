@@ -10,5 +10,5 @@ If you have a Windows PC that you want to use to transfer files to your Pi or re
 ***
 
 ### Important File Locations
-* Roms: /home/pi/RetroPie/roms/
-* Emulator BIOS: /home/pi/RetroPie/BIOS/
+* Roms: `/home/pi/RetroPie/roms/`
+* Emulator BIOS: `/home/pi/RetroPie/BIOS/`
