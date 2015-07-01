@@ -20,6 +20,7 @@ To change the password for the pi account, you need to be at the command line an
 
 
 ***
+**Various Linux Commands**
 
 There are a couple commands that you will likely use `cp`, `rm`, `man`, `sudo`, `cd`, `chmod` and `chown`. 
 
